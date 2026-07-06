@@ -1,0 +1,3 @@
+Quarterly pilot summary. The archive feature shipped to staging.
+Review depth held steady. Defect escape rate did not rise.
+Recommend scaling to a second team next sprint.

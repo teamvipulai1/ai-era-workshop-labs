@@ -1,0 +1,8 @@
+[
+  {"hash": "a1b2c3d", "type": "feat", "scope": "billing", "subject": "add GST-inclusive proration", "breaking": false},
+  {"hash": "e4f5g6h", "type": "fix", "scope": "auth", "subject": "reject expired reset tokens", "breaking": false},
+  {"hash": "i7j8k9l", "type": "feat", "scope": "api", "subject": "archive endpoint for old tasks", "breaking": true},
+  {"hash": "m0n1o2p", "type": "docs", "scope": "billing", "subject": "add runbook", "breaking": false},
+  {"hash": "q3r4s5t", "type": "fix", "scope": "search", "subject": "correct ranking tie-break", "breaking": false},
+  {"hash": "u6v7w8x", "type": "chore", "scope": "ci", "subject": "cache deps", "breaking": false}
+]

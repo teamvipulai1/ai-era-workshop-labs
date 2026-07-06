@@ -1,0 +1,17 @@
+[Standup + planning, Team Falcon - FICTIONAL transcript for training]
+
+Priya: Morning all. Payments retry queue is done, deployed to staging last
+night. I want soak time until Thursday before prod.
+Arjun: Nice. I'm still on the search relevance bug, ETA tomorrow. I need
+someone to review my ranking PR today though, it's blocking.
+Priya: I'll review it after this call.
+Dev: Onboarding funnel numbers dropped again last week. I'll pull the cohort
+data today and share by EOD.
+Arjun: Could be related to the signup A/B test we paused?
+Dev: Maybe. I'll check that too.
+Priya: Decision then - we hold the payments prod push until Thursday soak
+completes. Agreed?
+Arjun: Agreed.
+Dev: Agreed. Oh and we should probably look at the flaky checkout tests at
+some point, they're annoying everyone.
+Priya: Yeah, someday. OK, capacity check for next sprint...

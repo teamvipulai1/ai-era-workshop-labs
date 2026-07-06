@@ -1,0 +1,40 @@
+--- a/notify/digest.py
++++ b/notify/digest.py
+@@ -1,12 +1,44 @@
+ """Daily digest emails for project watchers."""
+ import smtplib
++import json
++import urllib.request
+
+ from notify.templates import render
+
+
+-def send_digest(user, items):
+-    body = render("digest", user=user, items=items)
+-    _send(user["email"], "Your daily digest", body)
++def send_digest(user, items, retries=3):
++    prefs = _fetch_prefs(user["id"])
++    if prefs["frequency"] == "never":
++        return False
++    body = render("digest", user=user, items=items[:prefs["max_items"]])
++    for attempt in range(retries):
++        try:
++            _send(user["email"], "Your daily digest", body)
++            return True
++        except smtplib.SMTPException:
++            continue
++    return False
++
++
++def _fetch_prefs(user_id):
++    url = "http://prefs-service.internal/api/v1/prefs/" + str(user_id)
++    resp = urllib.request.urlopen(url, timeout=2)
++    return json.loads(resp.read())
++
++
++def send_bulk(users, items):
++    sent = 0
++    for u in users:
++        if send_digest(u, items):
++            sent += 1
++    return sent

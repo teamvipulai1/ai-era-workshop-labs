@@ -1,0 +1,17 @@
+# AI data red-lines, as enforceable rules (slide 30)
+rules:
+  - id: aws_key
+    description: Hardcoded AWS access key
+    pattern: "AKIA[0-9A-Z]{16}"
+  - id: generic_secret
+    description: Assigned secret/token/password literal
+    pattern: "(?i)(secret|token|api_key|password)\\s*=\\s*['\"][^'\"]{8,}"
+  - id: pan_india
+    description: Indian PAN in code/data (personal data - DPDP)
+    pattern: "[A-Z]{5}[0-9]{4}[A-Z]"
+  - id: client_codename
+    description: Internal client codename must not leave the repo
+    pattern: "(?i)project[ _-]?(falcon|titan|redwood)"
+  - id: email_pii
+    description: Personal email address literal
+    pattern: "[a-zA-Z0-9._%+-]+@(gmail|yahoo|outlook|hotmail)\\.[a-z]{2,}"

@@ -1,0 +1,8 @@
+metric,value
+lead_time_hours,41
+deploy_freq_per_week,4
+change_failure_rate_pct,19
+review_comments_per_pr,2.1
+defect_escape_per_100_prs,7
+lines_ai_generated,8400
+suggestions_accepted_pct,71

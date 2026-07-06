@@ -1,0 +1,15 @@
+Workshop Lab License — "Leading Engineering Teams in the AI Era"
+Copyright (c) 2026 Vipul Verma. All rights reserved.
+
+You are granted a non-exclusive license to:
+  - clone, run, and modify these labs for your own learning; and
+  - use them internally within your own company to train your teams.
+
+You may NOT, without prior written permission:
+  - republish, sell, sublicense, or offer these materials as a paid
+    training product or service; or
+  - remove this notice from copies you distribute internally.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. Several
+labs intentionally contain insecure code and bugs for teaching purposes
+(see each lab's README). Do not deploy lab code to production.
